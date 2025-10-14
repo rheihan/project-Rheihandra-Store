@@ -6,7 +6,8 @@
 
 Selamat datang di **Rheihandra Store**, platform e-commerce modern yang dibangun dengan teknologi React untuk pengalaman berbelanja online yang cepat, intuitif, dan menarik. Aplikasi ini menampilkan berbagai produk elektronik, audio, aksesori, dan banyak lagi, dengan fitur pencarian real-time dan sistem keranjang belanja yang responsif.
 
-![Rheihandra Store Preview](https://via.placeholder.com/800x400/1a1a2e/00ffff?text=Rheihandra+Store+Preview)
+![Rheihandra Store Preview] ![Uploading image.png…]()
+
 
 ## ✨ Fitur Utama
 
